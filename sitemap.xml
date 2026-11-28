@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap index of corsaro-lab.github.io: the landing pages plus the sitemap of
+     every package site published under this domain. Add one entry per new site. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://corsaro-lab.github.io/sitemap-pages.xml</loc>
+    <lastmod>2026-11-28</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://corsaro-lab.github.io/SEMseeker/sitemap.xml</loc>
+  </sitemap>
+</sitemapindex>

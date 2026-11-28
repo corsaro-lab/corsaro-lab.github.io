@@ -1,0 +1,21 @@
+# corsaro-lab
+
+> Computational methods for genomics and clinical research by one independent researcher in bioinformatics and biostatistics, Luigi Corsaro, PhD (ORCID 0000-0003-1218-230X), in collaboration with clinicians and biologists. corsaro-lab is not a university department or a company: the name gathers the software and the research lines under one GitHub organization. Based in Milan, Italy.
+
+## Research lines
+
+- Stochastic epigenetic mutations: rare, sample-specific DNA methylation outliers as a signal of exposure and disease. Software: SEMseeker. Papers: Cancers 2023 (https://doi.org/10.3390/cancers15164109), Environmental Epigenetics 2024 (https://doi.org/10.1093/eep/dvae020), IJMS 2020 (https://doi.org/10.3390/ijms21145044).
+- Toxicogenomics: linking chemical exposures to genes and pathways through the Comparative Toxicogenomics Database. Software: ctdR.
+- Clinical genomics: interpretation of novel germline variants in patients and families. Papers: Frontiers in Oncology 2025 (https://doi.org/10.3389/fonc.2025.1497531), Genes 2024 (https://doi.org/10.3390/genes15050536).
+- Clinical chemistry and measurement methods: how the choice of assay changes clinical classification, LC-MS/MS against CLIA for vitamin D. Paper: Diagnostics 2026 (https://doi.org/10.3390/diagnostics16162514).
+
+## Software
+
+- [SEMseeker](https://corsaro-lab.github.io/SEMseeker/): R package for epigenome-wide association studies based on stochastic epigenetic mutations. Source: https://github.com/corsaro-lab/SEMseeker. DOI: https://doi.org/10.5281/zenodo.5095416. Documentation index for LLMs: https://corsaro-lab.github.io/SEMseeker/llms.txt
+- [ctdR](https://bioconductor.org/packages/ctdR): Bioconductor package for enrichment analysis of chemical-gene interactions from the Comparative Toxicogenomics Database (ORA, GSEA, CAMERA, GSVA). DOI: https://doi.org/10.18129/B9.bioc.ctdR
+
+## Author
+
+- [Luigi Corsaro, PhD](https://luigicorsaro.com/): personal site, full publication list at https://luigicorsaro.com/papers.html
+- ORCID: https://orcid.org/0000-0003-1218-230X
+- PhD thesis, Università degli Studi di Pavia, 2025, handle hdl:11571/1518135
