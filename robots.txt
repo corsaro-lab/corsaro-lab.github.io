@@ -25,3 +25,4 @@ Allow: /
 
 Sitemap: https://corsaro-lab.github.io/sitemap.xml
 Sitemap: https://corsaro-lab.github.io/SEMseeker/sitemap.xml
+Sitemap: https://corsaro-lab.github.io/ctdR/sitemap.xml
